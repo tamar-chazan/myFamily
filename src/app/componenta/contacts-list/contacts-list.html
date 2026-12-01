@@ -1,0 +1,17 @@
+<main class="contacts-page" dir="rtl">
+  <h1>אנשי קשר</h1>
+
+  <!-- @if (isLoading()) {
+    <p class="message loading">טוען אנשי קשר...</p>
+  } @else if (errorMessage()) {
+    <p class="message error">{{ errorMessage() }}</p>
+  } @else if (contacts().length === 0) {
+    <p class="message empty">אין אנשי קשר להצגה.</p>
+  } @else { -->
+    <section class="contacts-grid">
+      @for (contact of contacts(); track contact.id) {
+        <app-contant [contact]="contact"></app-contant>
+      }
+    </section>
+
+</main>

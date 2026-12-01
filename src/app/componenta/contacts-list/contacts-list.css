@@ -1,0 +1,38 @@
+.contacts-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  color: #28334f;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.message {
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.loading {
+  color: #5368b4;
+  background: #eef1fb;
+}
+
+.empty {
+  color: #68728a;
+  background: #f5f7fc;
+}
+
+.error {
+  color: #a32121;
+  background: #fff0f0;
+  border: 1px solid #f0b8b8;
+}

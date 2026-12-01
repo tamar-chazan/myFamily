@@ -1,13 +1,11 @@
 import { Component, Input } from '@angular/core';
-import { Person } from '../../../interfice/person'; 
-
+import { Contact } from '../../../../contact';
 
 @Component({
-  imports: [],
   selector: 'app-contant',
-  styleUrl: './contant.css',
   templateUrl: './contant.html',
+  styleUrl: './contant.css',
 })
 export class Contant {
-  @Input() ss: Person | undefined
+  @Input() contact!: Contact;
 }
